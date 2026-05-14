@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FARES — Frontend & Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- CANVAS PARTICLES -->
+<canvas id="particles-canvas"></canvas>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-name">FARES SAYED</div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+  <div class="loader-txt">Initializing Portfolio...</div>
+</div>
+
+<!-- VERTICAL NAV -->
+<nav id="nav">
+  <a class="nav-item active" href="#hero" data-section="hero">
+    <div class="nav-dot"></div>
+    <div class="nav-label">Home</div>
+  </a>
+  <div class="nav-line"></div>
+  <a class="nav-item" href="#about" data-section="about">
+    <div class="nav-dot"></div>
+    <div class="nav-label">About</div>
+  </a>
+  <div class="nav-line"></div>
+  <a class="nav-item" href="#skills" data-section="skills">
+    <div class="nav-dot"></div>
+    <div class="nav-label">Skills</div>
+  </a>
+  <div class="nav-line"></div>
+  <a class="nav-item" href="#projects" data-section="projects">
+    <div class="nav-dot"></div>
+    <div class="nav-label">Works</div>
+  </a>
+  <div class="nav-line"></div>
+  <a class="nav-item" href="#services" data-section="services">
+    <div class="nav-dot"></div>
+    <div class="nav-label">Services</div>
+  </a>
+  <div class="nav-line"></div>
+  <a class="nav-item" href="#contact" data-section="contact">
+    <div class="nav-dot"></div>
+    <div class="nav-label">Contact</div>
+  </a>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="orb orb-1"></div>
+  <div class="hero-left">
+    <div class="hero-eyebrow">Available for Work — 2026</div>
+    <div class="hero-name">
+      <span>FARES SAYED</span>
+      <span class="accent">DEV.</span>
+    </div>
+    <div class="hero-title">Frontend &amp; <em>Web Developer</em></div>
+    <p class="hero-desc">Crafting immersive digital experiences through clean code and thoughtful design. I build fast, modern, and memorable web products.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+    </div>
+    <div class="hero-socials">
+      <!-- GitHub -->
+      <a href="https://github.com/ElaskaryFares" class="social-link" title="GitHub" target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+      </a>
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/fares-elaskary/?skipRedirect=true" class="social-link" title="LinkedIn" target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      </a>
+      <!-- Twitter/X -->
+      <a href="https://x.com/Fares_Elaskaary" class="social-link" title="X (Twitter)" target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.259 5.631 5.905-5.631zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+
+
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="code-window">
+      <div class="code-titlebar">
+        <div class="code-dot"></div>
+        <div class="code-dot"></div>
+        <div class="code-dot"></div>
+        <div class="code-filename">portfolio.js</div>
+      </div>
+      <div class="code-body">
+<pre><span class="cm">// ⚡ Building the future</span>
+
+<span class="kw">const</span> <span class="fn">developer</span> = {
+  name: <span class="str">"Fares_Sayed"</span>,
+  role: <span class="str">"Frontend Dev"</span>,
+  skills: [
+    <span class="str">"HTML"</span>, <span class="str">"CSS"</span>,
+    <span class="str">"JavaScript"</span>,
+    <span class="str">"React"</span>, <span class="str">"C++"</span>
+  ],
+  passion: <span class="str">"Design + Code"</span>,
+  status: <span class="c">"available"</span> ✓
+};
+
+<span class="kw">function</span> <span class="fn">hire</span>(dev) {
+  <span class="kw">return</span> <span class="str">`Let's build`</span> +
+         <span class="str">" something"</span> +
+         <span class="str">" great 🚀"</span>;
+}
+
+<span class="fn">hire</span>(developer);<span class="code-cursor"></span></pre>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-ind">
+    <div class="scroll-line"></div>
+    Scroll to explore
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="orb orb-2"></div>
+  <div class="about-left reveal-left">
+    <div class="about-photo-wrap">
+      <div class="about-corner tl"></div>
+      <div class="about-corner br"></div>
+      <div class="about-photo-frame">
+        <div class="about-photo-inner">
+<img src="ChatGPT Image Jun 27, 2025, 11_47_40 PM.png" class="profile-img">
+          <div class="avatar-name"></div>
+        </div>
+      </div>
+      <div class="about-badge">Open to Work</div>
+    </div>
+    <div class="about-stats">
+      <div class="stat-item">
+        <div class="stat-num">1+</div>
+        <div class="stat-lbl">Years Exp</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">20+</div>
+        <div class="stat-lbl">Projects</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">15+</div>
+        <div class="stat-lbl">Clients</div>
+      </div>
+    </div>
+  </div>
+  <div class="about-right">
+    <div class="sec-header reveal">
+      <div class="sec-tag">About Me</div>
+      <div class="sec-title">WHO I<br>AM.</div>
+    </div>
+    <p class="about-desc reveal">
+      I'm <strong>Fares</strong>, a passionate frontend and web developer who turns ideas into reality through clean, purposeful code. I specialize in crafting fast, accessible, and visually compelling digital experiences that leave lasting impressions.
+    </p>
+<p class="about-desc reveal">
+  I create modern <strong>web experiences</strong> that combine clean design, smooth interactions, and responsive performance — transforming ideas into engaging and impactful digital products.
+</p>
+    <div class="tech-grid reveal">
+      <div class="tech-chip">HTML5</div>
+      <div class="tech-chip">CSS3</div>
+      <div class="tech-chip">Bootstrap / Tailwind</div>
+      <div class="tech-chip">JavaScript</div>
+      <div class="tech-chip">Three.js</div>      
+      <div class="tech-chip">React / SASS</div>
+      <div class="tech-chip">C++</div>
+      <div class="tech-chip">Responsive Design</div>
+      <div class="tech-chip">Figma</div>
+      <div class="tech-chip">Git / GitHub</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills">
+  <div class="sec-header reveal">
+    <div class="sec-tag">My Arsenal</div>
+    <div class="sec-title">SKILLS &<br>TOOLS.</div>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal" style="transition-delay:0s">
+      <div class="skill-icon"></div>
+      <div class="skill-name">HTML5</div>
+      <div class="skill-bar-wrap"><div class="skill-bar" data-width="95"></div></div>
+      <div class="skill-pct">95%</div>
+    </div>
+    <div class="skill-card reveal" style="transition-delay:0.08s">
+      <div class="skill-icon"></div>
+      <div class="skill-name">CSS3 & Animations</div>
+      <div class="skill-bar-wrap"><div class="skill-bar" data-width="92"></div></div>
+      <div class="skill-pct">92%</div>
+    </div>
+    <div class="skill-card reveal" style="transition-delay:0.16s">
+      <div class="skill-icon"></div>
+      <div class="skill-name">JavaScript</div>
+      <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div>
+      <div class="skill-pct">85%</div>
+    </div>
+    <div class="skill-card reveal" style="transition-delay:0.24s">
+      <div class="skill-icon"></div>
+      <div class="skill-name">React</div>
+      <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div>
+      <div class="skill-pct">80%</div>
+    </div>
+    <div class="skill-card reveal" style="transition-delay:0.32s">
+      <div class="skill-icon"></div>
+      <div class="skill-name">C++</div>
+      <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div>
+      <div class="skill-pct">75%</div>
+    </div>
+    <div class="skill-card reveal" style="transition-delay:0.4s">
+      <div class="skill-icon"></div>
+      <div class="skill-name">Responsive Design</div>
+      <div class="skill-bar-wrap"><div class="skill-bar" data-width="95"></div></div>
+      <div class="skill-pct">95%</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+  <div class="sec-header reveal">
+    <div class="sec-tag">My Work</div>
+    <div class="sec-title">SELECTED<br>PROJECTS.</div>
+  </div>
+  <div class="projects-grid">
+
+    <div class="proj-card reveal" style="transition-delay:0s">
+      <div class="proj-img">
+        <div class="proj-img-inner">
+          <div class="proj-img-glow"></div>
+          <div class="proj-num">01</div>
+          <div class="proj-overlay"></div>
+          <span><img class="proj-photo" src="hack termenal.png" alt="[ Screenshot ]"></span>
+        </div>
+        <div class="proj-tag">termenal</div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">Cyber Terminal Portfolio</div>
+        <div class="proj-desc">An immersive hacker-style developer portfolio inspired by retro terminals and cyberpunk aesthetics, featuring command-based navigation, animated matrix visuals, interactive system panels, and futuristic UI effects.</div>
+        <div class="proj-stack">
+          <span>HTML</span><span>Terminal UX</span><span>JavaScript</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://elaskaryfares.github.io/Cyber-Terminal-Portfolio/" class="proj-link" target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live Demo
+          </a>
+          <a href="#" class="proj-link">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card reveal" style="transition-delay:0.1s">
+      <div class="proj-img">
+        <div class="proj-img-inner">
+          <div class="proj-img-glow"></div>
+          <div class="proj-num">02</div>
+          <div class="proj-overlay"></div>
+          <span><img class="proj-photo" src="show prod.png" alt="[ Screenshot ]"></span>
+        </div>
+        <div class="proj-tag"> AI Experience</div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">Lumina AI Experience</div>
+        <div class="proj-desc">A cinematic futuristic landing page for an AI-powered product featuring immersive visuals, smooth animations, glowing gradients, premium typography, and interactive storytelling sections designed for next-generation digital experiences.</div>
+        <div class="proj-stack">
+          <span>React</span><span>Next.js</span><span>UI/UX</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://elaskaryfares.github.io/lumina/" class="proj-link" target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live Demo
+          </a>
+          <a href="#" class="proj-link">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card reveal" style="transition-delay:0.2s">
+      <div class="proj-img">
+        <div class="proj-img-inner">
+          <div class="proj-img-glow"></div>
+          <div class="proj-num">03</div>
+          <div class="proj-overlay"></div>
+          <span><img class="proj-photo" src="transetion scene .png" alt=""></span>
+        </div>
+        <div class="proj-tag">Creative</div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">MotionVerse Interactive Experience</div>
+        <div class="proj-desc">A visually immersive web experience focused on advanced transitions, fluid animations, cinematic scrolling effects, and dynamic motion design. Built to deliver a smooth, engaging user journey through creative interactions and modern visual storytelling.</div>
+        <div class="proj-stack">
+          <span>GSAP</span><span>Animation</span><span>JavaScript</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://elaskaryfares.github.io/Neon-echoes/" class="proj-link" target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live Demo
+          </a>
+          <a href="#" class="proj-link">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card reveal" style="transition-delay:0.2s">
+      <div class="proj-img">
+        <div class="proj-img-inner">
+          <div class="proj-img-glow"></div>
+          <div class="proj-num">04</div>
+          <div class="proj-overlay"></div>
+          <span><img class="proj-photo" src="game cyber zombie.png" alt=""></span>
+        </div>
+        <div class="proj-tag"> Game </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">Cyber Zombie Runner</div>
+        <div class="proj-desc">A fast-paced cyberpunk zombie runner game with neon visuals, smooth movement, intense action, and endless survival gameplay in a futuristic city.</div>
+        <div class="proj-stack">
+          <span>Three.js</span><span>CSS</span><span>JavaScript</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://elaskaryfares.github.io/Cyber-Zombie/" class="proj-link" target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live Demo
+          </a>
+          <a href="#" class="proj-link">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card reveal" style="transition-delay:0.2s">
+      <div class="proj-img">
+        <div class="proj-img-inner">
+          <div class="proj-img-glow"></div>
+          <div class="proj-num">05</div>
+          <div class="proj-overlay"></div>
+          <span><img class="proj-photo" src="1774404893070.jpeg" alt=""></span>
+        </div>
+        <div class="proj-tag"> SAAS </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">Trimpa Flight Booking Platform</div>
+        <div class="proj-desc">A modern flight and travel booking platform designed to simplify trip planning with a clean interface, smooth booking flow, real-time search experience, and responsive user-centered design for seamless travel reservations.</div>
+        <div class="proj-stack">
+          <span>React</span><span>CSS</span><span>JavaScript</span>
+        </div>
+        <div class="proj-links">
+          <a href="#" class="proj-link">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live Demo
+          </a>
+          <a href="#" class="proj-link">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div class="sec-header reveal">
+    <div class="sec-tag">What I Offer</div>
+    <div class="sec-title">SERVICES.</div>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="svc-num">01</div>
+      <span class="svc-icon"></span>
+      <div class="svc-title">Website Design</div>
+      <div class="svc-desc">Beautiful, responsive, and high-performing websites tailored to your brand identity and business goals.</div>
+      <div class="svc-arrow">
+        <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </div>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.1s">
+      <div class="svc-num">02</div>
+      <span class="svc-icon"></span>
+      <div class="svc-title">Portfolio Creation</div>
+      <div class="svc-desc">Standout portfolio websites that showcase your work and make recruiters and clients take notice.</div>
+      <div class="svc-arrow">
+        <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </div>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.2s">
+      <div class="svc-num">03</div>
+      <span class="svc-icon"></span>
+      <div class="svc-title">Landing Pages</div>
+      <div class="svc-desc">Conversion-optimized landing pages with compelling design and strategic UI/UX that drive real results.</div>
+      <div class="svc-arrow">
+        <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </div>
+    </div>
+    <div class="service-card reveal" style="transition-delay:0.3s">
+      <div class="svc-num">04</div>
+      <span class="svc-icon"></span>
+      <div class="svc-title">SaaS Web Interfaces</div>
+      <div class="svc-desc">Polished and intuitive SaaS web interfaces — from concept to pixel-perfect dashboard implementation.</div>
+      <div class="svc-arrow">
+        <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="contact-left">
+    <div class="sec-header reveal">
+      <div class="sec-tag">Get In Touch</div>
+      <div class="sec-title">LET'S<br>TALK.</div>
+    </div>
+    <p class="about-desc reveal" style="max-width:340px">Have a project in mind or want to collaborate? I'd love to hear from you. Drop a message and I'll get back to you shortly.</p>
+    <div class="contact-info">
+      <div class="contact-item reveal">
+        <div class="contact-icon">📧</div>
+        <div class="contact-item-text">
+          <div class="contact-item-label">Email</div>
+          <div class="contact-item-val">faressayedelaskry@email.com</div>
+        </div>
+      </div>
+      <div class="contact-item reveal" style="transition-delay:0.1s">
+        <div class="contact-icon">📍</div>
+        <div class="contact-item-text">
+          <div class="contact-item-label">Location</div>
+          <div class="contact-item-val">Cairo, Egypt</div>
+        </div>
+      </div>
+      <div class="contact-item reveal" style="transition-delay:0.2s">
+        <div class="contact-icon">⚡</div>
+        <div class="contact-item-text">
+          <div class="contact-item-label">Availability</div>
+          <div class="contact-item-val">Open to Freelance</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="contact-right reveal-right">
+    <div class="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Your Name</label>
+          <input type="text" name="name" class="form-input" placeholder="John Doe">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input type="email" name="email" class="form-input" placeholder="john@email.com">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Subject</label>
+        <input type="text" name="subject" class="form-input" placeholder="Project Inquiry">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message</label>
+        <textarea class="form-textarea" name="message" placeholder="Tell me about your project..."></textarea>
+      </div>
+      <button id="sendBtn" class="btn btn-primary" style="align-self:flex-start; cursor:none;" onclick="this.textContent='Sent! ✓'; this.style.background='#00c853'; setTimeout(()=>{this.textContent='Send Message'; this.style.background=''}, 2500)">Send Message</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-copy">© 2026 <span>FARES</span> — All Rights Reserved</div>
+  <div class="footer-socials">
+    <a href="https://github.com/ElaskaryFares" class="social-link" style="width:34px;height:34px" title="GitHub" target="_blank">
+      <svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/in/fares-elaskary/?skipRedirect=true" class="social-link" style="width:34px;height:34px" title="LinkedIn" target="_blank">
+      <svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+    </a>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>emailjs.init("Ev8yu8kBOF5Hg-GM6");
+
+const btn = document.getElementById("sendBtn");
+
+btn.addEventListener("click", function () {
+
+  const params = {
+    name: document.querySelector("[name='name']").value,
+    email: document.querySelector("[name='email']").value,
+    subject: document.querySelector("[name='subject']").value,
+    message: document.querySelector("[name='message']").value,
+  };
+
+  btn.textContent = "Sending...";
+
+  // 1st: send to YOU
+  const sendToMe = emailjs.send("service_ore5qae", "template_xksjz0k", params);
+
+  // 2nd: auto reply to USER
+  const autoReply = emailjs.send("service_ore5qae", "template_30w8zqj", params);
+
+  Promise.all([sendToMe, autoReply])
+    .then(() => {
+      btn.textContent = "Sent! ✓";
+      btn.style.background = "#00c853";
+
+      document.querySelector("[name='name']").value = "";
+      document.querySelector("[name='email']").value = "";
+      document.querySelector("[name='subject']").value = "";
+      document.querySelector("[name='message']").value = "";
+
+      setTimeout(() => {
+        btn.textContent = "Send Message";
+        btn.style.background = "";
+      }, 2500);
+    })
+    .catch((err) => {
+      console.log(err);
+      btn.textContent = "Failed ❌";
+
+      setTimeout(() => {
+        btn.textContent = "Send Message";
+      }, 2500);
+    });
+
+});
+</script>
+
+
+<script src="script.js"></script>
+</body>
+</html>
